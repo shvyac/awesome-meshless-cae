@@ -115,7 +115,7 @@ Other curated lists on CAE and simulation (none focus on meshless methods specif
 - [qd-cae/awesome-CAE](https://github.com/qd-cae/awesome-CAE) ![](https://shvyac.github.io/b/qd-cae/awesome-CAE.svg) - CAE frameworks, libraries and software in general.
 - [kimimgo/awesome-ai-cae](https://github.com/kimimgo/awesome-ai-cae) ![](https://shvyac.github.io/b/kimimgo/awesome-ai-cae.svg) - AI-ready CAE tools (CFD, FEA, SPH, DEM, neural operators, PINNs, MCP servers).
 - [anlijun/awesome-CAE-software](https://github.com/anlijun/awesome-CAE-software) ![](https://shvyac.github.io/b/anlijun/awesome-CAE-software.svg) - CAE software across the full workflow, including AI.
-- [shvyac/awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![](https://shvyac.github.io/b/shvyac/awesome-cad-cae.svg) - CAD / CAE topics (same maintainer).
+- [shvyac/awesome-cad-cam-cae](https://github.com/shvyac/awesome-cad-cam-cae) ![](https://shvyac.github.io/b/shvyac/awesome-cad-cam-cae.svg) - CAD / CAE topics (same maintainer).
 - [tkoyama010/awesome-lattice-boltzmann-method](https://github.com/tkoyama010/awesome-lattice-boltzmann-method) ![](https://shvyac.github.io/b/tkoyama010/awesome-lattice-boltzmann-method.svg) - Lattice Boltzmann method resources (no description yet).
 - [tkoyama010/awesome-open-source-cae](https://github.com/tkoyama010/awesome-open-source-cae) ![](https://shvyac.github.io/b/tkoyama010/awesome-open-source-cae.svg) - Open source CAE (not updated since 2023).
 
@@ -140,7 +140,7 @@ All curated lists maintained by [shvyac](https://github.com/shvyac):
 - [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![](https://shvyac.github.io/b/_/awesome-automotive-todo-mcp.svg)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![](https://shvyac.github.io/b/_/awesome-azure-ai-dynamics365-security.svg)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![](https://shvyac.github.io/b/_/awesome-ballroom-dance.svg)
-- [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![](https://shvyac.github.io/b/_/awesome-cad-cae.svg)
+- [awesome-cad-cam-cae](https://github.com/shvyac/awesome-cad-cam-cae) ![](https://shvyac.github.io/b/_/awesome-cad-cam-cae.svg)
 - [awesome-cms-ai](https://github.com/shvyac/awesome-cms-ai) ![](https://shvyac.github.io/b/_/awesome-cms-ai.svg)
 - [awesome-compute-cluster-ai](https://github.com/shvyac/awesome-compute-cluster-ai) ![](https://shvyac.github.io/b/_/awesome-compute-cluster-ai.svg)
 - [awesome-dashboards-visualization](https://github.com/shvyac/awesome-dashboards-visualization) ![](https://shvyac.github.io/b/_/awesome-dashboards-visualization.svg)
