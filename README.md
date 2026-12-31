@@ -30,6 +30,8 @@ Best for free surface, splashing, sloshing, lubrication, large deformation.
 - 🆓 [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH) ![](https://shvyac.github.io/b/InteractiveComputerGraphics/SPlisHSPlasH.svg) - SPH fluid simulation library.
 - 🆓 [PySPH](https://github.com/pypr/pysph) ![](https://shvyac.github.io/b/pypr/pysph.svg) - Python framework for SPH.
 - 🆓 [SPHinXsys](https://github.com/Xiangyu-Hu/SPHinXsys) ![](https://shvyac.github.io/b/Xiangyu-Hu/SPHinXsys.svg) - C++ multi-physics SPH library (fluid-structure interaction, solid dynamics, SYCL GPU).
+- 🆓 [TrixiParticles.jl](https://github.com/trixi-framework/TrixiParticles.jl) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/trixi-framework/TrixiParticles.jl.svg) - Julia framework for particle-based multiphysics (SPH) simulations.
+- 🆓 [diffSPH](https://github.com/tum-pbs/diffSPH) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tum-pbs/diffSPH.svg) - Differentiable SPH in PyTorch (GPU) for adjoint optimization and machine learning.
 - 💼 [Particleworks](https://prometech.co.jp/en/) - MPS-based particle solver (Prometech).
 - 💼 [Altair nanoFluidX](https://help.altair.com/hwcfdsolvers/nfx/topics/nanofluidx/overview_nanofluidx_r.htm) - GPU SPH for powertrain / e-motor lubrication (Altair, now part of Siemens).
 - 💼 [LS-DYNA (SPH)](https://www.ansys.com/products/structures/ansys-ls-dyna) - SPH for fluid-structure interaction and high-speed impact.
@@ -38,13 +40,13 @@ Best for free surface, splashing, sloshing, lubrication, large deformation.
 
 Best for external aerodynamics and aeroacoustics on complex geometry with fast pre-processing.
 
-- 🆓 [Palabos](https://gitlab.com/unigespc/palabos) - Parallel lattice Boltzmann solver.
+- 🆓 [Palabos](https://gitlab.com/unigespc/palabos) - Parallel lattice Boltzmann solver; multi-GPU version based on C++ standard parallelism.
 - 🆓 [waLBerla](https://www.walberla.net) - Massively parallel LBM framework.
-- 🆓 [OpenLB](https://www.openlb.net) - Open source LBM library.
+- 🆓 [OpenLB](https://www.openlb.net) - Open source LBM library (release 1.9, Dec 2025; GPU support via CUDA and HIP/ROCm).
 - 🆓 [Sailfish](https://github.com/sailfish-team/sailfish) ![](https://shvyac.github.io/b/sailfish-team/sailfish.svg) - GPU LBM (no longer actively maintained).
 - 🆓 [XLB](https://github.com/Autodesk/XLB) ![](https://shvyac.github.io/b/Autodesk/XLB.svg) - Differentiable lattice Boltzmann in Python (JAX / NVIDIA Warp) for physics-based ML, with multi-GPU and multi-resolution support in v0.3 (Autodesk).
 - 🆓 [FluidX3D](https://github.com/ProjectPhysX/FluidX3D) ![](https://shvyac.github.io/b/ProjectPhysX/FluidX3D.svg) - Fast, memory-efficient LBM on any GPU / CPU via OpenCL (source-available; free for non-commercial use only).
-- 🆓 [lettuce](https://github.com/lettucecfd/lettuce) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/lettucecfd/lettuce.svg) - PyTorch-based lattice Boltzmann framework; 0.3.0 adds a native CUDA code-generation backend (`pip install lettucecfd`).
+- 🆓 [lettuce](https://github.com/lettucecfd/lettuce) ![](https://shvyac.github.io/b/lettucecfd/lettuce.svg) - PyTorch-based lattice Boltzmann framework; 0.3.0 adds a native CUDA code-generation backend (`pip install lettucecfd`).
 - 💼 [Dassault PowerFLOW](https://www.3ds.com/products/simulia/powerflow) - Automotive aerodynamics / aeroacoustics.
 - 💼 [Simcenter XFlow](https://plm.sw.siemens.com/en-US/simcenter/fluids-thermal-simulation/xflow/) - LBM CFD (Siemens).
 
@@ -54,13 +56,17 @@ Best for fracture, crack propagation, soil / granular flow, extreme deformation.
 
 - 🆓 [Peridigm](https://github.com/peridigm/peridigm) ![](https://shvyac.github.io/b/peridigm/peridigm.svg) - Peridynamics code (Sandia).
 - 🆓 [PeriPy](https://github.com/alan-turing-institute/PeriPy) ![](https://shvyac.github.io/b/alan-turing-institute/PeriPy.svg) - Python peridynamics (no longer actively maintained; last commit 2021).
-- 🆓 [Peridynamics.jl](https://github.com/kaipartmann/Peridynamics.jl) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/kaipartmann/Peridynamics.jl.svg) - Julia package for parallel (multithreaded / MPI) peridynamics simulations of fracture.
-- 🆓 [PeriLab.jl](https://github.com/PeriHub/PeriLab.jl) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/PeriHub/PeriLab.jl.svg) - Julia peridynamics simulation framework (fracture, HPC; the additive-manufacturing module is licensed).
+- 🆓 [Peridynamics.jl](https://github.com/kaipartmann/Peridynamics.jl) ![](https://shvyac.github.io/b/kaipartmann/Peridynamics.jl.svg) - Julia package for parallel (multithreaded / MPI) peridynamics simulations of fracture.
+- 🆓 [PeriLab.jl](https://github.com/PeriHub/PeriLab.jl) ![](https://shvyac.github.io/b/PeriHub/PeriLab.jl.svg) - Julia peridynamics simulation framework (fracture, HPC; the additive-manufacturing module is licensed).
+- 🆓 [CabanaPD](https://github.com/ORNL/CabanaPD) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/ORNL/CabanaPD.svg) - Performance-portable peridynamics (and DEM) code built on Cabana / Kokkos for HPC and GPUs (ORNL).
 - 🆓 [Taichi MPM](https://github.com/yuanming-hu/taichi_mpm) ![](https://shvyac.github.io/b/yuanming-hu/taichi_mpm.svg) - High-performance MPM on Taichi.
 - 🆓 [Taichi](https://github.com/taichi-dev/taichi) ![](https://shvyac.github.io/b/taichi-dev/taichi.svg) - Parallel programming language used by many MPM / particle codes.
 - 🆓 [CB-Geo MPM](https://github.com/cb-geo/mpm) ![](https://shvyac.github.io/b/cb-geo/mpm.svg) - High-performance parallel material point method (C++) for geomechanics.
-- 🆓 [MPM3D-F90](https://github.com/xzhang66/MPM3D-F90) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/xzhang66/MPM3D-F90.svg) - Open source Fortran code for the three-dimensional material point method.
-- 🆓 [Anura3D](https://www.anura3d.com) - MPM for geomechanics.
+- 🆓 [MPM3D-F90](https://github.com/xzhang66/MPM3D-F90) ![](https://shvyac.github.io/b/xzhang66/MPM3D-F90.svg) - Open source Fortran code for the three-dimensional material point method.
+- 🆓 [Matter](https://github.com/larsblatny/matter) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/larsblatny/matter.svg) - C++ material point method solver for granular matter with elasto-viscoplastic rheologies.
+- 🆓 [GeoTaichi](https://github.com/Yihao-Shi/GeoTaichi) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Yihao-Shi/GeoTaichi.svg) - Taichi-powered GPU simulator for geophysical problems (MPM, DEM, IGA, FEM coupling).
+- 🆓 [MPM-Geomechanics](https://github.com/fabricix/MPM-Geomechanics) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/fabricix/MPM-Geomechanics.svg) - Open source MPM simulator for large-deformation soils and rocks (slope stability, landslides, tailings dams).
+- 🆓 [Anura3D](https://www.anura3d.com) - MPM for geomechanics (open-source version: [GitHub](https://github.com/Anura3D/Anura3D_OpenSource) ![](https://shvyac.github.io/b/Anura3D/Anura3D_OpenSource.svg)).
 - 💼 [LS-DYNA (EFG)](https://www.ansys.com/products/structures/ansys-ls-dyna) - Element-Free Galerkin for large-deformation solids.
 
 ## Voxel / Immersed Boundary

@@ -30,6 +30,8 @@
 - 🆓 [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH) ![](https://shvyac.github.io/b/InteractiveComputerGraphics/SPlisHSPlasH.svg) - SPH流体シミュレーションライブラリ。
 - 🆓 [PySPH](https://github.com/pypr/pysph) ![](https://shvyac.github.io/b/pypr/pysph.svg) - SPH用のPythonフレームワーク。
 - 🆓 [SPHinXsys](https://github.com/Xiangyu-Hu/SPHinXsys) ![](https://shvyac.github.io/b/Xiangyu-Hu/SPHinXsys.svg) - C++製のマルチフィジックスSPHライブラリ(流体構造連成、固体動力学、SYCLによるGPU対応)。
+- 🆓 [TrixiParticles.jl](https://github.com/trixi-framework/TrixiParticles.jl) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/trixi-framework/TrixiParticles.jl.svg) - Julia製の粒子法(SPH)マルチフィジックスシミュレーションフレームワーク。
+- 🆓 [diffSPH](https://github.com/tum-pbs/diffSPH) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tum-pbs/diffSPH.svg) - PyTorch製(GPU対応)の微分可能なSPH。随伴最適化や機械学習向け。
 - 💼 [Particleworks](https://prometech.co.jp/en/) - MPS法ベースの粒子ソルバー(プロメテック・ソフトウェア)。
 - 💼 [Altair nanoFluidX](https://help.altair.com/hwcfdsolvers/nfx/topics/nanofluidx/overview_nanofluidx_r.htm) - パワートレイン / eモーターの潤滑向けGPU SPH(Altair、現在はシーメンス傘下)。
 - 💼 [LS-DYNA (SPH)](https://www.ansys.com/products/structures/ansys-ls-dyna) - 流体構造連成や高速衝突向けのSPH。
@@ -38,13 +40,13 @@
 
 複雑形状の外部空力・空力音響に向いており、前処理が速いのが特長です。
 
-- 🆓 [Palabos](https://gitlab.com/unigespc/palabos) - 並列格子ボルツマンソルバー。
+- 🆓 [Palabos](https://gitlab.com/unigespc/palabos) - 並列格子ボルツマンソルバー。C++標準並列によるマルチGPU版あり。
 - 🆓 [waLBerla](https://www.walberla.net) - 大規模並列LBMフレームワーク。
-- 🆓 [OpenLB](https://www.openlb.net) - オープンソースのLBMライブラリ。
+- 🆓 [OpenLB](https://www.openlb.net) - オープンソースのLBMライブラリ(1.9は2025年12月公開。CUDAとHIP/ROCmによるGPU対応)。
 - 🆓 [Sailfish](https://github.com/sailfish-team/sailfish) ![](https://shvyac.github.io/b/sailfish-team/sailfish.svg) - GPU向けLBM(現在は積極的に保守されていません)。
 - 🆓 [XLB](https://github.com/Autodesk/XLB) ![](https://shvyac.github.io/b/Autodesk/XLB.svg) - 物理ベースML向けの微分可能な格子ボルツマン法Pythonライブラリ(JAX / NVIDIA Warp)。v0.3でマルチGPU・マルチ解像度に対応(Autodesk)。
 - 🆓 [FluidX3D](https://github.com/ProjectPhysX/FluidX3D) ![](https://shvyac.github.io/b/ProjectPhysX/FluidX3D.svg) - OpenCLであらゆるGPU / CPUで動く高速・省メモリなLBM(ソース公開、非商用利用のみ無料)。
-- 🆓 [lettuce](https://github.com/lettucecfd/lettuce) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/lettucecfd/lettuce.svg) - PyTorchベースの格子ボルツマン法フレームワーク。0.3.0でネイティブCUDAコード生成バックエンドを追加(`pip install lettucecfd`)。
+- 🆓 [lettuce](https://github.com/lettucecfd/lettuce) ![](https://shvyac.github.io/b/lettucecfd/lettuce.svg) - PyTorchベースの格子ボルツマン法フレームワーク。0.3.0でネイティブCUDAコード生成バックエンドを追加(`pip install lettucecfd`)。
 - 💼 [Dassault PowerFLOW](https://www.3ds.com/products/simulia/powerflow) - 自動車の空力・空力音響。
 - 💼 [Simcenter XFlow](https://plm.sw.siemens.com/en-US/simcenter/fluids-thermal-simulation/xflow/) - LBMベースのCFD(シーメンス)。
 
@@ -54,13 +56,17 @@
 
 - 🆓 [Peridigm](https://github.com/peridigm/peridigm) ![](https://shvyac.github.io/b/peridigm/peridigm.svg) - ペリダイナミクスのコード(Sandia)。
 - 🆓 [PeriPy](https://github.com/alan-turing-institute/PeriPy) ![](https://shvyac.github.io/b/alan-turing-institute/PeriPy.svg) - Python製ペリダイナミクス(現在は積極的に保守されていません。最終コミットは2021年)。
-- 🆓 [Peridynamics.jl](https://github.com/kaipartmann/Peridynamics.jl) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/kaipartmann/Peridynamics.jl.svg) - 破壊解析向けの並列(マルチスレッド / MPI)ペリダイナミクスJuliaパッケージ。
-- 🆓 [PeriLab.jl](https://github.com/PeriHub/PeriLab.jl) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/PeriHub/PeriLab.jl.svg) - Julia製ペリダイナミクスシミュレーションフレームワーク(破壊、HPC。積層造形モジュールはライセンス制)。
+- 🆓 [Peridynamics.jl](https://github.com/kaipartmann/Peridynamics.jl) ![](https://shvyac.github.io/b/kaipartmann/Peridynamics.jl.svg) - 破壊解析向けの並列(マルチスレッド / MPI)ペリダイナミクスJuliaパッケージ。
+- 🆓 [PeriLab.jl](https://github.com/PeriHub/PeriLab.jl) ![](https://shvyac.github.io/b/PeriHub/PeriLab.jl.svg) - Julia製ペリダイナミクスシミュレーションフレームワーク(破壊、HPC。積層造形モジュールはライセンス制)。
+- 🆓 [CabanaPD](https://github.com/ORNL/CabanaPD) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/ORNL/CabanaPD.svg) - Cabana / Kokkos ベースの、HPC・GPU向け性能可搬なペリダイナミクス(およびDEM)コード(ORNL)。
 - 🆓 [Taichi MPM](https://github.com/yuanming-hu/taichi_mpm) ![](https://shvyac.github.io/b/yuanming-hu/taichi_mpm.svg) - Taichi上の高性能MPM。
 - 🆓 [Taichi](https://github.com/taichi-dev/taichi) ![](https://shvyac.github.io/b/taichi-dev/taichi.svg) - 多くのMPM / 粒子コードが使う並列プログラミング言語。
 - 🆓 [CB-Geo MPM](https://github.com/cb-geo/mpm) ![](https://shvyac.github.io/b/cb-geo/mpm.svg) - 地盤工学向けの高性能な並列MPM(C++)。
-- 🆓 [MPM3D-F90](https://github.com/xzhang66/MPM3D-F90) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/xzhang66/MPM3D-F90.svg) - 3次元物質点法(MPM)のオープンソースFortranコード。
-- 🆓 [Anura3D](https://www.anura3d.com) - 地盤工学向けMPM。
+- 🆓 [MPM3D-F90](https://github.com/xzhang66/MPM3D-F90) ![](https://shvyac.github.io/b/xzhang66/MPM3D-F90.svg) - 3次元物質点法(MPM)のオープンソースFortranコード。
+- 🆓 [Matter](https://github.com/larsblatny/matter) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/larsblatny/matter.svg) - 弾粘塑性レオロジーを備えた、粒状体向けのC++製物質点法(MPM)ソルバー。
+- 🆓 [GeoTaichi](https://github.com/Yihao-Shi/GeoTaichi) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Yihao-Shi/GeoTaichi.svg) - Taichiベースの地盤・地球物理向けGPUシミュレータ(MPM、DEM、IGA、FEM連成)。
+- 🆓 [MPM-Geomechanics](https://github.com/fabricix/MPM-Geomechanics) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/fabricix/MPM-Geomechanics.svg) - 土や岩盤の大変形向けオープンソースMPMシミュレータ(斜面安定、地すべり、尾鉱ダム)。
+- 🆓 [Anura3D](https://www.anura3d.com) - 地盤工学向けMPM(オープンソース版: [GitHub](https://github.com/Anura3D/Anura3D_OpenSource) ![](https://shvyac.github.io/b/Anura3D/Anura3D_OpenSource.svg))。
 - 💼 [LS-DYNA (EFG)](https://www.ansys.com/products/structures/ansys-ls-dyna) - 大変形固体向けのElement-Free Galerkin法。
 
 ## ボクセル / イマーシブ境界法
